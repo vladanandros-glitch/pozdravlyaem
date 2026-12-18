@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Поздравляем! — Соберите все пожелания в одном месте</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Поздравляем!</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#templates">Шаблоны</a>
+        <a href="#features">Возможности</a>
+        <a href="#how">Как это работает</a>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню">☰</button>
+      <div class="header-actions" id="navAuth">
+        <a href="login.html" class="btn btn-primary">Войти</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-blob hero-blob-1"></div>
+    <div class="hero-blob hero-blob-2"></div>
+    <div class="container hero-inner">
+      <div>
+        <div class="hero-badge">✨ Онлайн-сервис поздравлений</div>
+        <h1>Соберите все <span>пожелания</span> в одном месте</h1>
+        <p class="hero-subtitle">
+          Создайте красивую персональную страницу для свадьбы, дня рождения, юбилея или выпускного.
+          Отправьте одну ссылку гостям — и все тёплые слова будут собраны здесь.
+        </p>
+        <div class="hero-actions">
+          <a href="login.html" class="btn btn-primary btn-lg">Создать поздравление →</a>
+          <a href="public.html?id=1" class="btn btn-secondary btn-lg">Посмотреть пример</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><strong>12</strong><span>готовых шаблонов</span></div>
+          <div class="stat"><strong>1 ссылка</strong><span>для всех гостей</span></div>
+          <div class="stat"><strong>0 ₽</strong><span>бесплатно и без установки</span></div>
+        </div>
+      </div>
+
+      <svg class="hero-illustration" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" role="img" aria-label="Иллюстрация поздравлений">
+        <defs>
+          <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#EEF2FF"/><stop offset="100%" stop-color="#FCE7F3"/>
+          </linearGradient>
+          <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#6C5CE7"/><stop offset="100%" stop-color="#EC4899"/>
+          </linearGradient>
+          <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0%" stop-color="#FDE68A"/><stop offset="100%" stop-color="#F59E0B"/>
+          </linearGradient>
+          <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#6C5CE7" flood-opacity="0.18"/>
+          </filter>
+          <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+            <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.10"/>
+          </filter>
+        </defs>
+        <rect x="30" y="20" width="540" height="480" rx="48" fill="url(#bg1)"/>
+        <circle cx="130" cy="110" r="70" fill="#DDD6FE" opacity="0.55"/>
+        <circle cx="485" cy="400" r="85" fill="#FBCFE8" opacity="0.55"/>
+
+        <g transform="rotate(-4 300 240)" filter="url(#softShadow)">
+          <rect x="165" y="105" width="270" height="285" rx="26" fill="#FFFFFF"/>
+          <rect x="165" y="105" width="270" height="90" rx="26" fill="url(#cardGrad)"/>
+          <rect x="165" y="165" width="270" height="30" fill="url(#cardGrad)"/>
+          <path d="M300 215 C300 215 255 188 255 160 C255 146 268 138 280 142 C290 145 296 153 300 161 C304 153 310 145 320 142 C332 138 345 146 345 160 C345 188 300 215 300 215 Z" fill="#EC4899"/>
+          <rect x="205" y="245" width="190" height="12" rx="6" fill="#E2E8F0"/>
+          <rect x="205" y="270" width="150" height="12" rx="6" fill="#E2E8F0"/>
+          <rect x="205" y="295" width="175" height="12" rx="6" fill="#E2E8F0"/>
+          <rect x="205" y="330" width="110" height="34" rx="17" fill="#6C5CE7"/>
+          <text x="260" y="352" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF" text-anchor="middle">Отправить</text>
+        </g>
+
+        <g transform="rotate(-8 150 390)" filter="url(#cardShadow)">
+          <rect x="70" y="335" width="170" height="115" rx="14" fill="#FFF7ED" stroke="#F59E0B" stroke-width="3"/>
+          <path d="M70 345 L155 405 L240 345" fill="none" stroke="#F59E0B" stroke-width="3" stroke-linejoin="round"/>
+          <path d="M155 385 C155 385 135 372 135 358 C135 351 142 347 148 349 C152 350 155 354 155 357 C155 354 158 350 162 349 C168 347 175 351 175 358 C175 372 155 385 155 385 Z" fill="#EC4899"/>
+        </g>
+
+        <g transform="rotate(7 455 400)" filter="url(#cardShadow)">
+          <rect x="400" y="355" width="110" height="95" rx="12" fill="#6C5CE7"/>
+          <rect x="390" y="338" width="130" height="28" rx="8" fill="#8B5CF6"/>
+          <rect x="445" y="338" width="20" height="112" fill="#FDE68A"/>
+          <path d="M455 338 C445 315 425 318 432 333 C436 340 448 340 455 338 Z" fill="url(#goldGrad)"/>
+          <path d="M455 338 C465 315 485 318 478 333 C474 340 462 340 455 338 Z" fill="url(#goldGrad)"/>
+        </g>
+
+        <g filter="url(#cardShadow)">
+          <rect x="40" y="185" width="128" height="52" rx="16" fill="#FFFFFF"/>
+          <circle cx="64" cy="211" r="12" fill="#DCFCE7"/>
+          <text x="64" y="216" font-size="12" text-anchor="middle">✨</text>
+          <text x="84" y="216" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Счастья!</text>
+        </g>
+        <g filter="url(#cardShadow)">
+          <rect x="425" y="150" width="135" height="52" rx="16" fill="#FFFFFF"/>
+          <circle cx="449" cy="176" r="12" fill="#FCE7F3"/>
+          <text x="449" y="181" font-size="12" text-anchor="middle">💖</text>
+          <text x="470" y="181" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#0F172A">Любви!</text>
+        </g>
+        <g filter="url(#cardShadow)">
+          <rect x="330" y="60" width="140" height="48" rx="16" fill="#FFFFFF"/>
+          <text x="400" y="90" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#6C5CE7" text-anchor="middle">🎉 Все пожелания</text>
+        </g>
+
+        <circle cx="95" cy="85" r="6" fill="#F59E0B"/>
+        <circle cx="515" cy="95" r="7" fill="#EC4899"/>
+        <circle cx="560" cy="260" r="5" fill="#6C5CE7"/>
+        <circle cx="45" cy="300" r="6" fill="#60A5FA"/>
+        <rect x="360" y="140" width="12" height="12" rx="3" fill="#FDE68A" transform="rotate(20 366 146)"/>
+        <rect x="120" y="270" width="10" height="10" rx="3" fill="#FBCFE8" transform="rotate(-15 125 275)"/>
+        <ellipse cx="520" cy="240" rx="26" ry="34" fill="#6C5CE7" opacity="0.9"/>
+        <path d="M520 274 L520 315" stroke="#94A3B8" stroke-width="2"/>
+        <ellipse cx="65" cy="150" rx="22" ry="28" fill="#EC4899" opacity="0.85"/>
+        <path d="M65 178 L65 215" stroke="#94A3B8" stroke-width="2"/>
+      </svg>
+    </div>
+  </section>
+
+  <div class="marquee">
+    <div class="marquee-track">
+      <span>🎉 Счастья и всех благ!</span><span>💖 Пусть мечты сбываются!</span>
+      <span>✨ Любви и вдохновения!</span><span>🎂 С Днём Рождения!</span>
+      <span>🥂 За новые горизонты!</span><span>🎓 Успехов и удачи!</span>
+      <span>👶 Здоровья малышу!</span><span>🏡 Уюта и тепла!</span>
+      <span>🎉 Счастья и всех благ!</span><span>💖 Пусть мечты сбываются!</span>
+      <span>✨ Любви и вдохновения!</span><span>🎂 С Днём Рождения!</span>
+      <span>🥂 За новые горизонты!</span><span>🎓 Успехов и удачи!</span>
+      <span>👶 Здоровья малышу!</span><span>🏡 Уюта и тепла!</span>
+    </div>
+  </div>
+
+  <section class="bento" id="features">
+    <div class="container">
+      <div class="section-head">
+        <h2>Всё для идеального поздравления</h2>
+        <p>Красивые шаблоны, удобная модерация и одна ссылка для всех гостей</p>
+      </div>
+      <div class="bento-grid">
+        <div class="bento-card bento-1">
+          <div><div class="bento-icon" style="background:#E0E7FF;">🎨</div>
+            <h3>Готовые тематические шаблоны</h3>
+            <p>12 стильных шаблонов под любое событие: свадьба, день рождения, юбилей, выпускной, Новый год, корпоратив и другие.</p>
+          </div>
+        </div>
+        <div class="bento-card bento-2">
+          <div class="bento-icon" style="background:#FCE7F3;">🔗</div>
+          <h3>Одна ссылка для гостей</h3>
+          <p>Отправьте ссылку в мессенджер — гости оставят пожелание без регистрации.</p>
+        </div>
+        <div class="bento-card bento-3">
+          <div class="bento-icon" style="background:#DCFCE7;">🛡️</div>
+          <h3>Модерация</h3>
+          <p>Вы сами одобряете или отклоняете пожелания перед публикацией.</p>
+        </div>
+        <div class="bento-card bento-4">
+          <div class="bento-icon" style="background:#FEF3C7;">🖼️</div>
+          <h3>Своя обложка и текст</h3>
+          <p>Загрузите фото, напишите поздравление и сразу увидите предпросмотр.</p>
+        </div>
+        <div class="bento-card bento-5">
+          <div class="bento-icon" style="background:rgba(255,255,255,0.12);">📱</div>
+          <h3>Удобно на смартфоне</h3>
+          <p>Страница красиво открывается на любом устройстве и готова к отправке друзьям.</p>
+        </div>
+        <div class="bento-card bento-6">
+          <div class="bento-icon" style="background:#FFE4E6;">💝</div>
+          <h3>Бесплатно</h3>
+          <p>Без подписок, установок и скрытых платежей.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="templates-section" id="templates">
+    <div class="container">
+      <div class="section-head">
+        <h2>Шаблоны для любого праздника</h2>
+        <p>Выберите настроение — а остальное настроите под себя</p>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="wedding">Свадьба</button>
+        <button class="filter-btn" data-filter="birthday">День рождения</button>
+        <button class="filter-btn" data-filter="anniversary">Юбилей</button>
+        <button class="filter-btn" data-filter="holiday">Праздники</button>
+        <button class="filter-btn" data-filter="special">Особые даты</button>
+      </div>
+      <div class="templates-grid" id="templatesGrid"></div>
+    </div>
+  </section>
+
+  <section class="mini-preview-section" id="try">
+    <div class="container">
+      <div class="section-head">
+        <h2>Попробуйте прямо сейчас</h2>
+        <p>Нажмите на шаблон — и посмотрите, как преобразится страница</p>
+      </div>
+      <div class="mini-preview-layout">
+        <div class="mini-preview-controls" id="miniControls">
+          <button class="mini-theme-btn active" data-theme="wedding">💍 Свадьба</button>
+          <button class="mini-theme-btn" data-theme="birthday">🎂 День рождения</button>
+          <button class="mini-theme-btn" data-theme="anniversary">🏆 Юбилей</button>
+          <button class="mini-theme-btn" data-theme="newyear">🎄 Новый год</button>
+          <button class="mini-theme-btn" data-theme="graduation">🎓 Выпускной</button>
+          <button class="mini-theme-btn" data-theme="valentine">❤️ 14 февраля</button>
+        </div>
+        <div class="mini-preview-stage theme-wedding" id="miniStage">
+          <div class="mini-card">
+            <div class="mini-cover"></div>
+            <h3 id="miniTitle">Свадьба Ивана и Марии</h3>
+            <p id="miniText">Дорогие друзья! Приглашаем вас разделить с нами самый счастливый день...</p>
+            <div class="mini-wish">✨ Счастья и любви!</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="how-it-works" id="how" style="padding:64px 0;">
+    <div class="container">
+      <div class="section-head">
+        <h2>Как это работает</h2>
+        <p>Три простых шага до готовой страницы поздравления</p>
+      </div>
+      <div class="bento-grid">
+        <div class="bento-card bento-4">
+          <div class="bento-icon" style="background:#EEF2FF;">1</div>
+          <h3>Создайте страницу</h3>
+          <p>Выберите шаблон, загрузите обложку и напишите текст поздравления.</p>
+        </div>
+        <div class="bento-card bento-4">
+          <div class="bento-icon" style="background:#FCE7F3;">2</div>
+          <h3>Отправьте ссылку</h3>
+          <p>Поделитесь ссылкой с гостями — они оставят свои пожелания.</p>
+        </div>
+        <div class="bento-card bento-4">
+          <div class="bento-icon" style="background:#DCFCE7;">3</div>
+          <h3>Модерируйте</h3>
+          <p>Одобряйте пожелания — получатель увидит только лучшее.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reviews-section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Что говорят организаторы</h2>
+        <p>Сервис помогает собрать тёплые слова без лишних усилий</p>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-avatar">👰</div>
+          <p>«Сделала страницу для свадьбы за 10 минут. Гости оставляли пожелания прямо с телефонов — очень удобно!»</p>
+          <div class="review-name">Анна, свадьба</div>
+        </div>
+        <div class="review-card">
+          <div class="review-avatar">🎂</div>
+          <p>«На день рождения дочки собрали целую книгу пожеланий. Модерация помогла убрать лишнее».</p>
+          <div class="review-name">Мария, день рождения</div>
+        </div>
+        <div class="review-card">
+          <div class="review-avatar">🏆</div>
+          <p>«Юбилей отца прошёл замечательно. Ссылку разослали в мессенджере, все быстро подключились».</p>
+          <div class="review-name">Иван, юбилей</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Частые вопросы</h2>
+        <p>Всё, что нужно знать перед созданием страницы</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq-item">
+          <summary>Как отправить ссылку гостям?</summary>
+          <p>В кабинете нажмите «Ссылка» — адрес скопируется. Отправьте его в мессенджер. Гости смогут оставить пожелание без регистрации.</p>
+        </details>
+        <details class="faq-item">
+          <summary>Нужно ли гостям регистрироваться?</summary>
+          <p>Нет. Гость указывает только имя и текст пожелания. Организатор потом одобряет или отклоняет его в разделе «Модерация».</p>
+        </details>
+        <details class="faq-item">
+          <summary>Можно ли загрузить свою обложку?</summary>
+          <p>Да. В редакторе нажмите на блок «Обложка» и выберите изображение до 5 МБ (JPG или PNG).</p>
+        </details>
+        <details class="faq-item">
+          <summary>Сколько стоит сервис?</summary>
+          <p>Сейчас сервис бесплатен и работает в демо-режиме. Данные сохраняются в вашем браузере.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-box">
+        <h2>Готовы собрать все поздравления?</h2>
+        <p>Создайте страницу за пару минут и поделитесь ею с гостями</p>
+        <a href="login.html" class="btn btn-lg">Создать поздравление</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Поздравляем!</a>
+          <p>Соберите все пожелания в одном месте — красиво, удобно и бесплатно.</p>
+        </div>
+        <div>
+          <h4>Документы</h4>
+          <ul>
+            <li><a href="privacy.html">Политика конфиденциальности</a></li>
+            <li><a href="terms.html">Пользовательское соглашение</a></li>
+            <li><a href="offer.html">Публичная оферта</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <ul>
+            <li><a href="mailto:info@pozdravlyaem.ru">info@pozdravlyaem.ru</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">© 2026 Поздравляем! Все права защищены.</div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+  <script src="app.js"></script>
+</body>
+</html>

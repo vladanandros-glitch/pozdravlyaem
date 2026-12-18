@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Вход — Поздравляем!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="login">
+  <div class="auth-wrapper">
+    <div class="auth-card card">
+      <div class="logo" style="justify-content:center;margin-bottom:24px;">Поздравляем!</div>
+      <h2 style="text-align:center;margin-bottom:8px;">Вход для организатора</h2>
+      <p style="text-align:center;color:var(--color-text-secondary);margin-bottom:24px;">Только организаторы могут создавать и модерировать страницы</p>
+      <form id="loginForm">
+        <div class="form-group"><label class="form-label">Email</label><input type="email" class="input" id="email" required placeholder="organizer@mail.ru"></div>
+        <div class="form-group"><label class="form-label">Пароль</label><input type="password" class="input" id="password" required placeholder="••••••••"></div>
+        <div id="authError" style="display:none;color:var(--color-danger);font-size:14px;margin-bottom:16px;"></div>
+        <button type="submit" class="btn btn-primary" style="width:100%;">Войти в кабинет</button>
+      </form>
+      <a href="index.html" class="btn btn-ghost" style="width:100%;margin-top:12px;">← На главную</a>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
